@@ -1,0 +1,9 @@
+phase,t_start_s,t_end_s,speed_kmh,driver_route,driver_danger_pct,safest_route,safest_danger_pct,driver_took_safest,score
+LAUNCH,0.0,4.5,22,BEHIND SAINZ,10,GO LEFT,4,false,86
+BRAKING,4.5,7.5,193,HOLD LINE,34,HOLD LINE,34,true,87
+TURN 1,7.5,12.0,119,MIDDLE,21,MIDDLE,21,true,92
+TURN 2,12.0,13.5,216,HOLD LINE,40,HOLD LINE,40,true,86
+TURN 3,13.5,19.5,228,INSIDE LINE,17,INSIDE LINE,17,true,93
+FLAT OUT,19.5,23.0,293,SLIPSTREAM,39,GO LEFT,9,false,60
+HAIRPIN,23.0,26.5,152,INSIDE,16,INSIDE,16,true,94
+EXIT,26.5,27.5,,,,,,true,94
